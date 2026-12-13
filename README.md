@@ -45,9 +45,9 @@ Sorted by **Company Valuation/Revenue (Descending)** — reflecting market leade
 
 ## 📦 Open-Source GitHub Projects
 
-Sorted by **GitHub Stars (Descending)** — each badge links to the repo's stargazers page.
+Sorted by **GitHub_Stars (Descending)** — each badge links to the repo's stargazers page.
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Unleash](https://github.com/Unleash/unleash)** <a href="https://github.com/Unleash/unleash/stargazers"><img src="https://img.shields.io/github/stars/Unleash/unleash?style=social&color=white" alt="Stars" /></a> | 14,377 ⭐ | Largest open-source feature flag platform. SDKs evaluate locally (nanosecond latency), no user data shared, in-memory caching. Progressive rollouts, custom constraints (geo, customer type, telemetry), variants for A/B testing, **Unleash Signals/Actions** for automated rollbacks. Self-hosted or single-tenant private instance. |
 | **[GrowthBook](https://github.com/growthbook/growthbook)** <a href="https://github.com/growthbook/growthbook/stargazers"><img src="https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white" alt="Stars" /></a> | 8,713 ⭐ | Open-source feature flagging & experimentation with self-hosted option. Bayesian & frequentist statistics, visual editor, warehouse-native experimentation. Integrates with Snowflake, BigQuery, Redshift, Postgres, ClickHouse. |
